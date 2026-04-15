@@ -6,6 +6,8 @@ This project is a real-time AI-based driver monitoring system that detects drows
 
 It uses webcam input to analyse facial landmarks and provides alerts when fatigue is detected. The system also logs events and visualises them through an interactive dashboard.
 
+SEE VIDEO DEMONSTRATION ON LINKEDIN: https://www.linkedin.com/posts/sparobanks_i-built-an-system-that-detects-driver-drowsiness-activity-7450317510870093825-M4CQ
+
 ## Key Features
 
 * Real-time face and landmark detection
